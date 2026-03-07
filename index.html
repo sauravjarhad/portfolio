@@ -3,28 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saurav Manoj Jarhad — Software Engineer</title>
-  <meta name="description" content="Portfolio of Saurav Manoj Jarhad — Software Engineer & Open Source Enthusiast specializing in AI/ML, React, and modern web development." />
+  <title>Saurav Jarhad — Data Scientist & Frontend Developer</title>
+  <meta name="description" content="Portfolio of Saurav Manoj Jarhad — Data Scientist &amp; Frontend Developer specializing in ML, AI, and modern web development." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Animated background particles -->
-  <canvas id="particles-canvas"></canvas>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-outline" id="cursor-outline"></div>
 
   <!-- Navigation -->
   <nav id="navbar">
     <div class="nav-container">
-      <a href="#" class="nav-logo">&lt;SJ /&gt;</a>
-      <ul class="nav-links">
-        <li><a href="#home" class="nav-link active">Home</a></li>
+      <a href="#home" class="nav-logo">SAURAV.</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
+      <a href="mailto:sauravjarhad.tech@gmail.com" class="nav-cta">Hire Me</a>
       <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
@@ -32,133 +34,58 @@
   </nav>
 
   <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        Open Source Enthusiast
-      </div>
-      <h1 class="hero-title">
-        Hi, I'm <span class="gradient-text">Saurav</span>
-        <br />
-        <span class="hero-subtitle typewriter" id="typewriter"></span>
-      </h1>
-      <p class="hero-description">
-        Software Engineer crafting intelligent solutions at the intersection of
-        <strong>AI/ML</strong> and <strong>modern web technologies</strong>.
-        I build things that make a difference.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">
+  <section id="home" class="hero-section">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-services">
+          <div class="service-item reveal">
+            <span class="service-num">01</span>
+            <span class="service-name">Data Science</span>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">02</span>
+            <span class="service-name">Machine Learning</span>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">03</span>
+            <span class="service-name">Frontend Dev</span>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">04</span>
+            <span class="service-name">AI / Deep Learning</span>
+          </div>
+        </div>
+        <div class="hero-name-block">
+          <h1 class="hero-name">SAURAV<br/>JARHAD</h1>
+          <p class="hero-role"><em>Data Scientist</em> &amp; Frontend Developer</p>
+        </div>
+        <a href="#projects" class="cta-button">
           <span>View My Work</span>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-        <a href="#contact" class="btn btn-secondary">
-          <span>Get in Touch</span>
-        </a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
-          <span class="stat-label">Projects</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat">
-          <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
-          <span class="stat-label">Technologies</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat">
-          <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
-          <span class="stat-label">Passion</span>
-        </div>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="hero-avatar-wrapper">
-        <div class="avatar-ring"></div>
-        <div class="avatar-ring ring-2"></div>
-        <div class="avatar-glow"></div>
-        <div class="hero-avatar">
-          <span class="avatar-initials">SJ</span>
-        </div>
-      </div>
-      <div class="floating-badge badge-1">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-        AI/ML
-      </div>
-      <div class="floating-badge badge-2">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
-        React
-      </div>
-      <div class="floating-badge badge-3">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-        Code
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="section about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">01 — About</span>
-        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I'm <strong>Saurav Manoj Jarhad</strong>, a passionate Software Engineer with a deep interest in
-            building intelligent and scalable applications. My journey spans from training machine learning
-            models that predict real-world outcomes to crafting beautiful, responsive user interfaces with React.
-          </p>
-          <p>
-            I thrive in the open-source ecosystem, believing that collaboration drives innovation.
-            Whether it's developing an AI-powered fraud detection system or a real-time traffic prediction model,
-            I bring curiosity, rigor, and creativity to every project.
-          </p>
-          <div class="about-highlights">
-            <div class="highlight-card">
-              <div class="highlight-icon">🎯</div>
-              <h4>Problem Solver</h4>
-              <p>Breaking down complex challenges into elegant solutions</p>
-            </div>
-            <div class="highlight-card">
-              <div class="highlight-icon">🚀</div>
-              <h4>Fast Learner</h4>
-              <p>Constantly exploring new technologies and frameworks</p>
-            </div>
-            <div class="highlight-card">
-              <div class="highlight-icon">🤝</div>
-              <h4>Team Player</h4>
-              <p>Thriving in collaborative, open-source environments</p>
-            </div>
+          <div class="cta-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </div>
-        </div>
-        <div class="about-terminal">
-          <div class="terminal-window">
-            <div class="terminal-header">
-              <div class="terminal-dot red"></div>
-              <div class="terminal-dot yellow"></div>
-              <div class="terminal-dot green"></div>
-              <span class="terminal-title">saurav@portfolio ~ $</span>
+        </a>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card glass-card">
+          <div class="hero-card-label">ABOUT ME</div>
+          <p class="hero-card-text">
+            I'm Saurav Manoj Jarhad — a <strong>Data Scientist &amp; Frontend Developer</strong> based in India.
+            I transform raw data into actionable insights and build beautiful, performant web experiences.
+            Passionate about AI, machine learning, and the intersection of data &amp; design.
+          </p>
+          <div class="hero-card-stats">
+            <div class="hstat">
+              <span class="hstat-num">2+</span>
+              <span class="hstat-label">Projects</span>
             </div>
-            <div class="terminal-body">
-              <div class="terminal-line">
-                <span class="terminal-prompt">$</span>
-                <span class="terminal-command">cat about.json</span>
-              </div>
-              <pre class="terminal-output">{
-  <span class="json-key">"name"</span>: <span class="json-value">"Saurav Manoj Jarhad"</span>,
-  <span class="json-key">"role"</span>: <span class="json-value">"Software Engineer"</span>,
-  <span class="json-key">"passion"</span>: <span class="json-value">"Open Source"</span>,
-  <span class="json-key">"interests"</span>: [
-    <span class="json-value">"Artificial Intelligence"</span>,
-    <span class="json-value">"Machine Learning"</span>,
-    <span class="json-value">"Web Development"</span>
-  ],
-  <span class="json-key">"mantra"</span>: <span class="json-value">"Code. Learn. Repeat."</span>
-}</pre>
+            <div class="hstat">
+              <span class="hstat-num">8+</span>
+              <span class="hstat-label">Tools</span>
+            </div>
+            <div class="hstat">
+              <span class="hstat-num">100%</span>
+              <span class="hstat-label">Passion</span>
             </div>
           </div>
         </div>
@@ -166,267 +93,322 @@
     </div>
   </section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="section skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">02 — Skills</span>
-        <h2 class="section-title">My <span class="gradient-text">Tech Stack</span></h2>
+  <!-- Infinite Carousel -->
+  <div class="carousel-wrapper">
+    <div class="carousel-track" id="carousel-track">
+      <!-- Items duplicated in JS -->
+      <div class="carousel-item">
+        <div class="carousel-card gradient-card-1">
+          <span class="carousel-card-num">01</span>
+          <h3>Traffic Prediction</h3>
+          <p>ML &amp; Data Science</p>
+        </div>
       </div>
-      <div class="skills-grid">
-        <div class="skill-card" data-skill="ai">
-          <div class="skill-icon-wrapper">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M12 2a4 4 0 0 1 4 4c0 1.1-.9 2-2 2h-4c-1.1 0-2-.9-2-2a4 4 0 0 1 4-4z"/>
-                <path d="M12 8v8"/>
-                <path d="M8 12h8"/>
-                <circle cx="12" cy="20" r="2"/>
-                <path d="M10 20H6a2 2 0 0 1-2-2v-3"/>
-                <path d="M14 20h4a2 2 0 0 0 2-2v-3"/>
-                <path d="M4 11V6"/>
-                <path d="M20 11V6"/>
-              </svg>
-            </div>
-          </div>
-          <h3>AI / ML</h3>
-          <p>Building intelligent models for prediction, classification, and anomaly detection.</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      <div class="carousel-item">
+        <div class="carousel-card gradient-card-2">
+          <span class="carousel-card-num">02</span>
+          <h3>Fraud Detection</h3>
+          <p>AI &amp; Deep Learning</p>
         </div>
+      </div>
+      <div class="carousel-item">
+        <div class="carousel-card gradient-card-3">
+          <span class="carousel-card-num">03</span>
+          <h3>Data Visualization</h3>
+          <p>Python &amp; Pandas</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="carousel-card gradient-card-4">
+          <span class="carousel-card-num">04</span>
+          <h3>Neural Networks</h3>
+          <p>TensorFlow &amp; Keras</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="carousel-card gradient-card-1">
+          <span class="carousel-card-num">05</span>
+          <h3>React Apps</h3>
+          <p>Frontend Development</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="carousel-card gradient-card-2">
+          <span class="carousel-card-num">06</span>
+          <h3>Scikit-Learn</h3>
+          <p>Model Training</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
-        <div class="skill-card" data-skill="react">
-          <div class="skill-icon-wrapper">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <circle cx="12" cy="12" r="2.5"/>
-                <ellipse cx="12" cy="12" rx="10" ry="4"/>
-                <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/>
-                <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/>
-              </svg>
-            </div>
-          </div>
-          <h3>React</h3>
-          <p>Crafting dynamic, component-driven user interfaces with modern React patterns.</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+  <!-- About / Profile Section -->
+  <section id="about" class="about-section">
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <span class="section-label">— WHO I AM</span>
+        <h2 class="about-heading">PROFILE</h2>
+        <div class="about-detail">
+          <span class="detail-category">BACKGROUND</span>
+          <p>Data Scientist &amp; Frontend Developer based in India. I turn complex data problems into elegant solutions and build intuitive interfaces.</p>
         </div>
+        <div class="about-detail">
+          <span class="detail-category">EXPERTISE</span>
+          <p>Machine Learning · Deep Learning · Python · React · Data Analysis · Neural Networks · Web Development</p>
+        </div>
+        <div class="about-detail">
+          <span class="detail-category">EDUCATION</span>
+          <p>Pursuing studies in Computer Science &amp; Engineering with a focus on AI/ML and modern web technologies.</p>
+        </div>
+        <div class="about-detail">
+          <span class="detail-category">CONTACT</span>
+          <p>
+            <a href="mailto:sauravjarhad.tech@gmail.com" class="about-link">sauravjarhad.tech@gmail.com</a><br/>
+            <a href="https://github.com/sauravjarhad" target="_blank" rel="noopener noreferrer" class="about-link">github.com/sauravjarhad</a>
+          </p>
+        </div>
+      </div>
+      <div class="about-center">
+        <div class="about-divider"></div>
+      </div>
+      <div class="about-right reveal">
+        <div class="about-visual-card">
+          <div class="av-initials">SJ</div>
+          <div class="av-label">SAURAV MANOJ JARHAD</div>
+          <div class="av-role">Data Scientist &amp; Frontend Developer</div>
+          <div class="av-location">📍 India</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="skill-card" data-skill="html">
-          <div class="skill-icon-wrapper">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <polyline points="16 18 22 12 16 6"/>
-                <polyline points="8 6 2 12 8 18"/>
-                <line x1="12" y1="2" x2="12" y2="22"/>
-              </svg>
-            </div>
+  <!-- Skills / Tools Section -->
+  <section id="skills" class="tools-section">
+    <div class="tools-inner">
+      <div class="tools-left reveal">
+        <span class="section-label">— TECH STACK</span>
+        <h2 class="tools-heading">TOOLS &amp;<br/>TECHNOLOGIES</h2>
+        <div class="tools-grid">
+          <div class="tool-item">
+            <span class="tool-icon">🐍</span>
+            <span class="tool-name">Python</span>
           </div>
-          <h3>HTML</h3>
-          <p>Semantic, accessible markup that forms the backbone of every web experience.</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <div class="tool-item">
+            <span class="tool-icon">🧠</span>
+            <span class="tool-name">TensorFlow</span>
+          </div>
+          <div class="tool-item">
+            <span class="tool-icon">⚛️</span>
+            <span class="tool-name">React</span>
+          </div>
+          <div class="tool-item">
+            <span class="tool-icon">📜</span>
+            <span class="tool-name">JavaScript</span>
+          </div>
+          <div class="tool-item">
+            <span class="tool-icon">🌐</span>
+            <span class="tool-name">HTML/CSS</span>
+          </div>
+          <div class="tool-item">
+            <span class="tool-icon">📊</span>
+            <span class="tool-name">Pandas</span>
+          </div>
+          <div class="tool-item">
+            <span class="tool-icon">🔬</span>
+            <span class="tool-name">Scikit-Learn</span>
+          </div>
+          <div class="tool-item">
+            <span class="tool-icon">🔧</span>
+            <span class="tool-name">Git</span>
+          </div>
         </div>
+      </div>
+      <div class="tools-right reveal">
+        <p class="tools-desc">
+          I work at the intersection of <strong class="cyan-bold">data science</strong> and
+          <strong class="cyan-bold">frontend development</strong>. My toolkit spans from
+          training <strong class="orange-bold">machine learning models</strong> with Python and
+          TensorFlow to crafting <strong class="orange-bold">responsive UIs</strong> with React
+          and modern CSS. I believe in clean code, thoughtful design, and data-driven decisions.
+        </p>
+        <div class="tools-cta">
+          <a href="#projects" class="tools-btn">See My Projects</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="skill-card" data-skill="css">
-          <div class="skill-icon-wrapper">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M4 2l1.57 17.15L12 22l6.43-2.85L20 2H4z"/>
-                <path d="M16 8H8l.5 5h7l-.5 4.5L12 19l-3-1.5-.2-2.5"/>
-              </svg>
-            </div>
-          </div>
-          <h3>CSS</h3>
-          <p>Pixel-perfect styling with animations, responsive layouts, and modern techniques.</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-        </div>
+  <!-- Category Grid -->
+  <section class="categories-section">
+    <div class="categories-grid">
+      <div class="category-card cat-1 reveal">
+        <span class="cat-number">01</span>
+        <h3 class="cat-title">DATA<br/>SCIENCE</h3>
+        <p class="cat-desc">Turning raw data into actionable insights through statistical analysis and visualization.</p>
+      </div>
+      <div class="category-card cat-2 reveal">
+        <span class="cat-number">02</span>
+        <h3 class="cat-title">MACHINE<br/>LEARNING</h3>
+        <p class="cat-desc">Building predictive models that learn from data to solve real-world problems.</p>
+      </div>
+      <div class="category-card cat-3 reveal">
+        <span class="cat-number">03</span>
+        <h3 class="cat-title">WEB<br/>DEVELOPMENT</h3>
+        <p class="cat-desc">Crafting performant, accessible, and beautiful web experiences with modern tools.</p>
+      </div>
+      <div class="category-card cat-4 reveal">
+        <span class="cat-number">04</span>
+        <h3 class="cat-title">AI<br/>RESEARCH</h3>
+        <p class="cat-desc">Exploring deep learning, neural networks, and cutting-edge AI applications.</p>
       </div>
     </div>
   </section>
 
   <!-- Projects Section -->
-  <section id="projects" class="section projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">03 — Projects</span>
-        <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+  <section id="projects" class="projects-section">
+    <div class="projects-inner">
+      <div class="projects-header reveal">
+        <span class="section-label">— FEATURED WORK</span>
+        <h2 class="projects-heading">PROJECTS</h2>
       </div>
       <div class="projects-grid">
-
-        <!-- Project 1 -->
-        <article class="project-card" id="project-traffic">
-          <div class="project-image">
-            <div class="project-image-inner traffic-visual">
-              <div class="visual-icon">
-                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                  <path d="M3 17l6-6 4 4 8-8"/>
-                  <path d="M17 7h4v4"/>
-                </svg>
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-1">
+            <div class="project-vis-content">
+              <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+              <div class="proj-bars">
+                <div class="proj-bar" style="height:40%"></div>
+                <div class="proj-bar" style="height:65%"></div>
+                <div class="proj-bar" style="height:50%"></div>
+                <div class="proj-bar" style="height:80%"></div>
+                <div class="proj-bar" style="height:70%"></div>
               </div>
-              <div class="visual-grid">
-                <div class="grid-bar" style="--height: 40%"></div>
-                <div class="grid-bar" style="--height: 65%"></div>
-                <div class="grid-bar" style="--height: 50%"></div>
-                <div class="grid-bar" style="--height: 80%"></div>
-                <div class="grid-bar" style="--height: 70%"></div>
-                <div class="grid-bar" style="--height: 90%"></div>
-                <div class="grid-bar" style="--height: 60%"></div>
-              </div>
-            </div>
-            <div class="project-overlay">
-              <span>View Project →</span>
             </div>
           </div>
           <div class="project-content">
             <div class="project-tags">
-              <span class="tag">Machine Learning</span>
-              <span class="tag">Python</span>
-              <span class="tag">Data Science</span>
+              <span class="ptag ptag-orange">Python</span>
+              <span class="ptag ptag-cyan">Machine Learning</span>
+              <span class="ptag ptag-orange">Data Science</span>
             </div>
-            <h3>Traffic Prediction Using ML</h3>
-            <p>
-              A machine learning system that analyzes historical traffic data to predict
-              congestion patterns, helping optimize routes and reduce commute times.
-              Leverages regression models and time-series analysis for accurate forecasting.
+            <h3 class="project-title">Traffic Prediction Using ML</h3>
+            <p class="project-desc">
+              A machine learning system that analyzes historical traffic data to predict congestion
+              patterns, helping optimize routes and reduce commute times. Uses regression models
+              and time-series analysis for accurate real-world forecasting.
             </p>
-            <div class="project-links">
-              <a href="#" class="project-link">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                Source Code
-              </a>
-            </div>
+            <a href="https://github.com/sauravjarhad" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              View on GitHub
+            </a>
           </div>
         </article>
 
-        <!-- Project 2 -->
-        <article class="project-card" id="project-fraud">
-          <div class="project-image">
-            <div class="project-image-inner fraud-visual">
-              <div class="visual-icon">
-                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                  <path d="M9 12l2 2 4-4"/>
-                </svg>
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-2">
+            <div class="project-vis-content">
+              <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+              <div class="shield-rings">
+                <div class="sring"></div>
+                <div class="sring sring-md"></div>
+                <div class="sring sring-lg"></div>
               </div>
-              <div class="visual-shield-rings">
-                <div class="shield-ring"></div>
-                <div class="shield-ring ring-md"></div>
-                <div class="shield-ring ring-lg"></div>
-              </div>
-            </div>
-            <div class="project-overlay">
-              <span>View Project →</span>
             </div>
           </div>
           <div class="project-content">
             <div class="project-tags">
-              <span class="tag">AI</span>
-              <span class="tag">Cybersecurity</span>
-              <span class="tag">Deep Learning</span>
+              <span class="ptag ptag-cyan">AI</span>
+              <span class="ptag ptag-orange">Cybersecurity</span>
+              <span class="ptag ptag-cyan">Deep Learning</span>
             </div>
-            <h3>Fraud Detection — Phishing Analysis</h3>
-            <p>
-              An AI-powered fraud detection system that identifies phishing attempts
-              in real-time using deep learning classification. Analyzes URL patterns,
-              email content, and behavioral signals to protect users from cyber threats.
+            <h3 class="project-title">Fraud Detection — Phishing Analysis</h3>
+            <p class="project-desc">
+              An AI-powered fraud detection system that identifies phishing attempts in real-time
+              using deep learning classification. Analyzes URL patterns, email content, and
+              behavioral signals to protect users from cyber threats.
             </p>
-            <div class="project-links">
-              <a href="#" class="project-link">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                Source Code
-              </a>
-            </div>
+            <a href="https://github.com/sauravjarhad" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              View on GitHub
+            </a>
           </div>
         </article>
-
       </div>
     </div>
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="section contact">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">04 — Contact</span>
-        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
-        <p class="section-subtitle">Have a project in mind, or just want to say hi? Drop me a line!</p>
+  <section id="contact" class="contact-section">
+    <div class="contact-title-row reveal">
+      <h2 class="contact-big-title">CONTACT</h2>
+    </div>
+    <div class="contact-grid-layout">
+      <div class="contact-cell contact-cell-email reveal">
+        <span class="contact-cell-label">EMAIL</span>
+        <a href="mailto:sauravjarhad.tech@gmail.com" class="contact-cell-value">sauravjarhad.tech<br/>@gmail.com</a>
       </div>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <div class="contact-card">
-            <div class="contact-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                <polyline points="22 6 12 13 2 6"/>
-              </svg>
-            </div>
-            <div>
-              <h4>Email</h4>
-              <a href="mailto:sauravjarhad.tech@gmail.com">sauravjarhad.tech@gmail.com</a>
-            </div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-            </div>
-            <div>
-              <h4>Location</h4>
-              <p>India</p>
-            </div>
-          </div>
-          <div class="contact-cta">
-            <p>Open for opportunities & collaborations</p>
-            <div class="status-indicator">
-              <span class="status-dot"></span>
-              Available for work
-            </div>
-          </div>
+      <div class="contact-cell contact-cell-location reveal">
+        <span class="contact-cell-label">LOCATION</span>
+        <span class="contact-cell-value">India</span>
+        <span class="contact-cell-sub">Available Worldwide (Remote)</span>
+      </div>
+      <div class="contact-cell contact-cell-social reveal">
+        <span class="contact-cell-label">SOCIAL</span>
+        <div class="social-links">
+          <a href="https://github.com/sauravjarhad" target="_blank" rel="noopener noreferrer" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
         </div>
-        <form id="contact-form" class="contact-form">
-          <div class="form-group">
-            <input type="text" id="form-name" placeholder=" " required />
-            <label for="form-name">Your Name</label>
-          </div>
-          <div class="form-group">
-            <input type="email" id="form-email" placeholder=" " required />
-            <label for="form-email">Your Email</label>
-          </div>
-          <div class="form-group">
-            <textarea id="form-message" rows="5" placeholder=" " required></textarea>
-            <label for="form-message">Your Message</label>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <span>Send Message</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-          </button>
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          Open to Opportunities
+        </div>
+      </div>
+      <div class="contact-cell contact-cell-message reveal">
+        <span class="contact-cell-label">SEND A MESSAGE</span>
+        <form id="contact-form" class="contact-form-mini">
+          <input type="text" placeholder="Your name" class="mini-input" required />
+          <input type="email" placeholder="Your email" class="mini-input" required />
+          <textarea placeholder="Your message" rows="3" class="mini-input mini-textarea" required></textarea>
+          <button type="submit" class="mini-submit">Send →</button>
         </form>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <a href="#" class="footer-logo">&lt;SJ /&gt;</a>
-        <p class="footer-text">Designed & built by Saurav Manoj Jarhad</p>
-        <div class="footer-links">
-          <a href="mailto:sauravjarhad.tech@gmail.com" class="footer-link" aria-label="Email">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-              <polyline points="22 6 12 13 2 6"/>
-            </svg>
-          </a>
-        </div>
-        <p class="footer-copy">&copy; 2026 Saurav Manoj Jarhad. All rights reserved.</p>
+  <footer class="site-footer">
+    <div class="footer-watermark">SAURAV JARHAD</div>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-logo">SAURAV.</div>
+        <p class="footer-tagline">Data Scientist &amp; Frontend Developer<br/>Building tomorrow's solutions today.</p>
       </div>
+      <div class="footer-right">
+        <div class="footer-col">
+          <span class="footer-col-title">Navigate</span>
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#about" class="footer-link">About</a>
+          <a href="#projects" class="footer-link">Projects</a>
+          <a href="#skills" class="footer-link">Skills</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">Connect</span>
+          <a href="mailto:sauravjarhad.tech@gmail.com" class="footer-link">Email</a>
+          <a href="https://github.com/sauravjarhad" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Saurav Manoj Jarhad. All rights reserved.</span>
     </div>
   </footer>
 
   <!-- Scroll to top -->
   <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 
   <script src="script.js"></script>
