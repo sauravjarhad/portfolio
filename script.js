@@ -23,11 +23,11 @@
   });
 
   // Lerp factor for outline lag
-  var LERP = 0.12;
+  var lerpFactor = 0.12;
 
   function animateCursor() {
-    outlineX += (mouseX - outlineX) * LERP;
-    outlineY += (mouseY - outlineY) * LERP;
+    outlineX += (mouseX - outlineX) * lerpFactor;
+    outlineY += (mouseY - outlineY) * lerpFactor;
     outline.style.left = outlineX + 'px';
     outline.style.top = outlineY + 'px';
     requestAnimationFrame(animateCursor);
@@ -178,7 +178,7 @@ document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
     var target = document.querySelector(targetId);
     if (!target) return;
     e.preventDefault();
-    var navH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 72;
+    var navH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 72;
     var top = target.getBoundingClientRect().top + window.scrollY - navH;
     window.scrollTo({ top: top, behavior: 'smooth' });
   });

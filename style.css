@@ -1168,7 +1168,7 @@ a.contact-cell-value:hover {
   font-family: Helvetica, Arial, sans-serif;
   font-weight: 900;
   font-size: clamp(4rem, 18vw, 14rem);
-  color: rgba(255,255,255,0.04);
+  color: rgba(255,255,255,0.06);
   letter-spacing: -0.05em;
   line-height: 1;
   pointer-events: none;
